@@ -5,7 +5,7 @@ public class MertaniHenger {
     private double sugar, magassag;
 
     public MertaniHenger(double r, double m) {
-       this.sugar = r;
+        this.sugar = r;
         this.magassag = m;
         hengerDarab++;
     }

@@ -5,11 +5,11 @@ public class TomorHenger extends MertaniHenger {
 
     public TomorHenger(double r, double m, double fajsuly) {
         super(r, m);
-        this.fajsuly = 1;
+        this.fajsuly = fajsuly;
     }
 
     public TomorHenger(double r, double m) {
-        super(r, m);
+        this(r, m, 1);
     }
 
     public double getFajsuly() {
