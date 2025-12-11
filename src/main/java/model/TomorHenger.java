@@ -1,6 +1,6 @@
 package model;
 
-public class TomorHenger extends Henger{
+public class TomorHenger extends MertaniHenger {
     private double fajsuly;
 
     public TomorHenger(double r, double m, double fajsuly) {

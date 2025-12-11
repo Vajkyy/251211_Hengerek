@@ -1,15 +1,17 @@
 package model;
 
-public class Cso extends TomorHenger {
+public class LyukasHenger extends TomorHenger {
     private double falvastagsag;
 
 
-    public Cso(double r, double m, double fajsuly) {
+    public LyukasHenger(double r, double m, double fajsuly, double falvastagsag) {
         super(r, m, fajsuly);
+        this.falvastagsag = falvastagsag;
     }
 
-    public Cso(double r, double m) {
+    public LyukasHenger(double r, double m, double falvastagsag) {
         super(r, m);
+        this.falvastagsag = falvastagsag;
     }
 
     public double getFalvastagsag() {
@@ -17,7 +19,7 @@ public class Cso extends TomorHenger {
     }
 
     public double terfogat() {
-        return super.terfogat();
+        return super.terfogat() * getFajsuly();
     }
 
     @Override

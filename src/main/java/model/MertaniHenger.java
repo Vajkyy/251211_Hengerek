@@ -1,10 +1,10 @@
 package model;
 
-public class Henger {
+public class MertaniHenger {
     private static int hengerDarab = 0;
     private double sugar, magassag;
 
-    public Henger(double r, double m) {
+    public MertaniHenger(double r, double m) {
        this.sugar = r;
         this.magassag = m;
         hengerDarab++;
